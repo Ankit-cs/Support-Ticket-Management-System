@@ -347,5 +347,4 @@ For convenience during evaluation, the sign-in modal in the frontend includes on
 
 3. **Why Next.js with the 60-30-10 color scheme?**
    Next.js App Router provides fast server-side and client-side rendering. Using the Oat (60%), Forest (30%), and Tomato (10%) palette creates a calm, modern interface where the Tomato red color immediately draws user attention to primary call-to-action buttons and urgent tickets.
-#   S u p p o r t - T i c k e t - M a n a g e m e n t - S y s t e m  
- 
+# Support-Ticket-Management-System
